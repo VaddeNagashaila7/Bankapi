@@ -1,0 +1,46 @@
+# --- FastAPI Core ---
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# --- Database ORM ---
+sqlalchemy==2.0.29
+alembic==1.13.1
+python-multipart==0.0.9
+
+# --- JWT & Token Handling ---
+python-jose[cryptography]==3.3.0
+
+# --- Password Hashing ---
+# passlib[bcrypt]==1.7.4
+
+# --- Validation ---
+pydantic==2.6.3
+email-validator==2.1.1
+
+# --- Environment Variables ---
+python-dotenv==1.0.1
+
+# --- Async DB (optional) ---
+aiosqlite==0.20.0
+# asyncpg removed (causes issues on Windows)
+
+# --- Dev Tools (optional, safe versions) ---
+black==24.2.0
+isort==5.13.2
+pytest==8.1.1
+httpx==0.27.0
+
+# --- Linters (optional) ---
+pylint==3.1.0
+mypy==1.8.0
+
+pydantic-settings==2.2.1
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+passlib[bcrypt]
+python-dotenv
+PyJWT
+alembic
+python-multipart
