@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏦 Bank Management System</h1>
+
+<!-- AUTH -->
+<section>
+    <h2>Register</h2>
+    <input id="reg_username" placeholder="Username">
+    <input id="reg_password" type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <script src="js/app.js"></script>
+</section>
+
+<section>
+    <h2>Login</h2>
+    <input id="log_username" placeholder="Username">
+    <input id="log_password" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</section>
+
+<hr>
+
+<!-- CUSTOMERS -->
+<section>
+    <h2>Create Customer</h2>
+    <input id="cust_name" placeholder="Full Name">
+    <input id="cust_email" placeholder="Email">
+    <input id="cust_phone" placeholder="Phone">
+    <input id="cust_address" placeholder="Address">
+    <button onclick="createCustomer()">Create</button>
+</section>
+
+<section>
+    <h2>Get Customer</h2>
+    <input id="cust_id_get" placeholder="Customer ID">
+    <button onclick="getCustomer()">Get</button>
+    <pre id="cust_result"></pre>
+</section>
+
+<section>
+    <h2>Update Customer</h2>
+    <input id="cust_id_update" placeholder="Customer ID">
+    <input id="cust_update_name" placeholder="Full Name">
+    <input id="cust_update_email" placeholder="Email">
+    <input id="cust_update_phone" placeholder="Phone">
+    <input id="cust_update_address" placeholder="Address">
+    <button onclick="updateCustomer()">Update</button>
+</section>
+
+<section>
+    <h2>Delete Customer</h2>
+    <input id="cust_id_delete" placeholder="Customer ID">
+    <button onclick="deleteCustomer()">Delete</button>
+</section>
+
+<hr>
+
+<!-- ACCOUNTS -->
+<section>
+    <h2>Create Account</h2>
+    <input id="acc_customer_id" placeholder="Customer ID">
+    <input id="acc_type" placeholder="Account Type">
+    <input id="acc_initial" placeholder="Initial Deposit">
+    <button onclick="createAccount()">Create</button>
+</section>
+
+<section>
+    <h2>Get Account</h2>
+    <input id="acc_id_get" placeholder="Account ID">
+    <button onclick="getAccount()">Get</button>
+    <pre id="acc_result"></pre>
+</section>
+
+<hr>
+
+<!-- TRANSACTIONS -->
+<section>
+    <h2>Deposit</h2>
+    <input id="dep_acc_id" placeholder="Account ID">
+    <input id="dep_amount" placeholder="Amount">
+    <button onclick="deposit()">Deposit</button>
+</section>
+
+<section>
+    <h2>Withdraw</h2>
+    <input id="with_acc_id" placeholder="Account ID">
+    <input id="with_amount" placeholder="Amount">
+    <button onclick="withdraw()">Withdraw</button>
+</section>
+
+<section>
+    <h2>Transfer</h2>
+    <input id="tr_from" placeholder="From Account ID">
+    <input id="tr_to" placeholder="To Account ID">
+    <input id="tr_amount" placeholder="Amount">
+    <button onclick="transfer()">Transfer</button>
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
